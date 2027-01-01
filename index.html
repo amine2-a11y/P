@@ -7,7 +7,7 @@
 
 <style>
 *,*::before,*::after{-webkit-box-sizing:border-box;box-sizing:border-box;margin:0;padding:0}
-html,body{background-image:linear-gradient(rgba(3,8,18,.48),rgba(3,8,18,.62)),url("amine-bg.jpg");background-size:cover;background-position:center center;background-repeat:no-repeat;html,body{height:100vh;width:100vw;overflow:hidden;background:#06080d;background:-webkit-radial-gradient(50% 25%,circle,#101829 0%,#06080d 75%,#020305 100%);background:radial-gradient(circle at 50% 25%,#101829 0%,#06080d 75%,#020305 100%);color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;padding:12px 0;-webkit-font-smoothing:antialiased}
+html,body{height:100vh;width:100vw;overflow:hidden;background:#06080d;background:-webkit-radial-gradient(50% 25%,circle,#101829 0%,#06080d 75%,#020305 100%);background:radial-gradient(circle at 50% 25%,#101829 0%,#06080d 75%,#020305 100%);color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;padding:12px 0;-webkit-font-smoothing:antialiased}
 .brand-logo{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;-webkit-flex-shrink:0;flex-shrink:0;margin-bottom:8px}
 .brand-logo img{width:150px;height:44px;object-fit:contain}
 #Header{text-align:center;margin-bottom:12px;padding:0 16px;-webkit-flex-shrink:0;flex-shrink:0}
@@ -61,6 +61,24 @@ footer,#foot{font-size:16px;font-weight:800;color:#7fd0a0;letter-spacing:.5px;ba
 @keyframes fadeUp{0%{opacity:0;-webkit-transform:translateY(10px);transform:translateY(10px)}100%{opacity:1;-webkit-transform:translateY(0);transform:translateY(0)}}
 @-webkit-keyframes pulse{0%,100%{opacity:1;-webkit-transform:scale(1);transform:scale(1)}50%{opacity:.45;-webkit-transform:scale(.85);transform:scale(.85)}}
 @keyframes pulse{0%,100%{opacity:1;-webkit-transform:scale(1);transform:scale(1)}50%{opacity:.45;-webkit-transform:scale(.85);transform:scale(.85)}}
+
+/* AMINE PS4 theme background: final override for the PS4 WebKit browser */
+html, body {
+  background-color: #06080d !important;
+  background-image: linear-gradient(rgba(3, 8, 18, 0.42), rgba(3, 8, 18, 0.60)), url("amine-bg.jpg") !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+}
+body {
+  position: relative;
+}
+.brand-logo, #Header, #card, #foot, footer {
+  position: relative;
+  z-index: 1;
+}
+
 </style>
 
 
